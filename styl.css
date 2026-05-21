@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css?familyPacific0&display=swap');
+
+body {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    background-color: #FFF0F8;
+    max-height: 120vh;
+}
+
+
+#kn {
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    width: 250px;
+    background-color: #FF5C9E;
+    border-color: #D93080;
+    border-width: 3px;
+    border-radius: 14px;
+    font-size: large;
+    cursor: pointer;
+    color: #fff;
+}
+
+#pin {
+    width: 200px;
+    height: 200px;
+    margin-right: auto;
+}
+
+#plastinka {
+    width: 300px;
+    height: 200px;
+   margin-left: auto;
+    cursor: pointer;
+}
+
+#knop {
+     justify-content: center;
+    align-items: center;
+    height: 70px;
+    width: 250px;
+     background-color: #FF5C9E;
+    border-color: #D93080;
+    color: #fff;
+    border-width: 3px;
+    border-radius: 14px;
+    font-size: large;
+ 
+}
+
+#kn2 {
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    width: 250px;
+    background-color: #FF5C9E;
+    border-color: #D93080;
+    border-width: 3px;
+    border-radius: 14px;
+    font-size: large;
+    cursor: pointer;
+    color: #fff;
+}
+
+
+#buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 300px;
+   
+}
+
+#kn:hover {
+    height: 80px;
+    width: 270px;
+    background-color: #FF78AE;
+}
+
+#kn2:hover {
+    height: 80px;
+    width: 270px;
+     background-color: #FF78AE;
+}
+
+#knop:hover {
+    height: 80px;
+    width: 270px;
+     background-color: #FF78AE;
+}
+
+#kn:active {
+    height: 60px;
+    width: 230px;
+    box-shadow: 0 2px 0 #B01860;
+    transform: translate(4px);
+     background-color: #C02070;
+}
+
+#kn2:active {
+    height: 60px;
+    width: 230px;
+    box-shadow: 0 2px 0 #B01860;
+    transform: translate(4px);
+     background-color: #C02070;
+}
+
+#knop:active {
+    height: 60px;
+    width: 230px;
+    box-shadow: 0 2px 0 #B01860;
+    transform: translate(4px);
+     background-color: #C02070;
+}
+
+.but {
+    box-shadow: 0 6px 0 #B01860;
+    transition: all 0.1s;
+    font-family: 'pacifico';
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+#plastinka.playing {
+    animation: spin 2s linear infinite;
+}
+
+h1 {
+    margin-bottom: auto;
+}
+
+h1 {
+    margin-bottom: 30px;
+    font-size: 240%;
+    font-family: 'pacifico', cursive;
+    white-space: nowrap;
+
+}
+
+body {
+    max-height: 715px;
+    overflow: hidden;
+}

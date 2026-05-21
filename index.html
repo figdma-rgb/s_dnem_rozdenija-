@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+  /* 1. Делаем body прозрачным по умолчанию */
+  body {
+    opacity: 0;
+    /* 2. Плавно проявляем за 0.6 секунды при загрузке */
+    animation: fadeIn 0.6s ease-in forwards;
+  }
+
+  @keyframes fadeIn {
+    to { opacity: 1; }
+  }
+</style>
+    <link rel="stylesheet" href="styl.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>с днём рождения!!!!!</title>
+    <link rel="stylesheet" href="styl2.css">
+</head>
+<body>
+    <div id="lewy>">
+    <img src="fot3.jpg" id="koz" class="fot" width="240px" height="242px"><br>
+    <img src="fot2.jpg" id="ul" class="fot" width="240px" height="242px"><br>
+    <img src="fot1.jpg" id="kros" class="fot" width="240px" height="242px">
+    </div>
+    <img src="pin.png" id="pin">
+    <div id="buttons">
+        <h1>С Днём Рождения Вероника!</h1>
+     <form action="pismo.html">
+    <button value="pojmaj" class="but" id="knop">Прочитать</button>
+    </form>
+        <button type="button" class="but" id="kn2" onclick="mus()">Нажми на меня</button>
+    <form action="karta.html">
+    <button value="nazmi" class="but" id="kn">Нажми на меня</button>
+    </form>
+    </div>
+    <img src="plastinka.png" id="plastinka" onclick="mus()">
+    <div id="prawy">
+<img src="kos.jpg" id="kos" class="fot2" width="240px" height="242px"><br>
+<img src="wow.jpg" id="wow" class="fot2" width="240px" height="242px"><br>
+<img src="kar.jpg" id="kar" class="fot2" width="240px" height="242px"> 
+    </div>
+    </body>
+    <audio id="audio" src="viagra.mp3"></audio>
+    <script>
+
+        const audio = document.getElementById("audio");
+        const btn = document.getElementById("plastinka");
+        function mus() {
+            if(audio.paused) {
+                audio.play();
+                btn.classList.add('playing');
+            } else {
+                audio.pause();
+                btn.classList.remove('playing');
+            }
+        }
+    </script>
+</body>
+</html>

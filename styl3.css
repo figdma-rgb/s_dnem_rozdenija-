@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css?familyPacific0&display=swap');
+
+
+
+#buket {
+ width: 200px;
+    height: 200px;
+    margin-right: 650px;;
+}
+
+#auue {
+background-color: #FFF0F8;
+width: 190px;
+border-color: #D93080;
+border-width: 5px;
+color: #D93080;
+ height: 70px;
+    width: 150px;
+    border-radius: 14px;
+    font-size: 150%;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+#auue:hover {
+    background-color: #D93080;
+    color: #FFF0F8;
+}
+
+
+
+body {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    background-color: #FFF0F8;
+    min-height: 100vh;
+}
+
+#buket {
+    width: 180px;
+    height: 180px;
+    margin: 0;
+    align-self: flex-end;
+}
+
+#auue {
+    align-self: flex-end;
+    margin-bottom: 20px;
+
+}
+
+.letter-wrapper {
+    position: relative;
+    display: inline-block;
+    align-self: center;
+}
+
+#center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    justify-content: space-between;
+    padding: 10px 0 20px;
+    min-height: 100vh;
+}
+
+#bottom-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 400px;
+}
+#letter-bg {
+    display: block;
+}
+
+.letter-text {
+    position: absolute;
+    top: 8%;
+    left: 12%;
+    width: 76%;
+    font-size: 1rem;
+    color: #4A2020;
+    line-height: 1.8;
+}
+
+body {
+    max-height: 715px;
+    overflow: hidden;
+}
+
+p {
+    font-family: 'Courgette', cursive;
+}

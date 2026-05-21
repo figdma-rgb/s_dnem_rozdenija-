@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <style>
+  /* 1. Делаем body прозрачным по умолчанию */
+  body {
+    opacity: 0;
+    /* 2. Плавно проявляем за 0.6 секунды при загрузке */
+    animation: fadeIn 0.6s ease-in forwards;
+  }
+
+  @keyframes fadeIn {
+    to { opacity: 1; }
+  }
+</style>
+    <link rel="stylesheet" href="styl.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>с днём рождения!!!!!</title>
+    <link rel="stylesheet" href="styl2.css">
+</head>
+<body id="body2">
+    <div id="lewy>">
+    <img src="mua.jpg" id="mua" class="fot" width="240px" height="242px"><br>
+    <img src="he.jpg" id="he" class="fot" width="240px" height="242px"><br>
+    <img src="uh.jpg" id="uh" class="fot" width="240px" height="242px">
+    </div>
+    <div id="center">
+    <div id="map"></div>
+    <div id="wishText" >Нажми на кнопку </div>
+<button type="button" onclick="showWish()" id="pz">Нажми на меня</button>
+<div id="bottom-row">
+<img src="pin2.png" id="pin2" width="200px" height="200px">
+    <form action="index.html">
+    <button id="aue" > Назад</button>
+    </form>
+    </div>
+    </div>
+    <div id="prawy">
+<img src="aj.jpg" id="aj" class="fot2" width="240px" height="242px"><br>
+<img src="neb.jpg" id="neb" class="fot2" width="240px" height="242px"><br>
+<img src="mel.jpg" id="mel" class="fot2" width="240px" height="242px"> 
+    </div>
+   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+  const gdansk = [54.352, 18.6466];
+  const dubna  = [56.7333, 37.1667];
+  const center = [(gdansk[0]+dubna[0])/2, (gdansk[1]+dubna[1])/2];
+
+  const map = L.map('map').setView(center, 5);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+
+  L.marker(gdansk).addTo(map).bindPopup('Гданьск 🇵🇱 — Я здесь');
+  L.marker(dubna).addTo(map).bindPopup('Дубна 🇷🇺 — Она здесь 💖');
+
+  const route = L.polyline([gdansk, dubna], {
+    color: '#FF5C9E', weight: 3, dashArray: '10, 8'
+  }).addTo(map);
+
+  map.fitBounds(route.getBounds(), { padding: [40, 40] });
+</script>
+<script>
+const wishes = [
+  "ты смеёшься, и мне становится теплее",
+"ты как солнце, за тысячу километров все равно греешь",
+"иногда не верю что мне так повезло ",
+"стоит только подумать и ты уже не выходишь из головы",
+"ты как вино, за три года только похорошела",
+"рядом с тобой можно быть настоящим ",
+"обожаю то, насколько ты настоящая ",
+"твой смех заразительный даже когда слышишь его в голове ",
+"ты самая лучшая, даже на расстоянии это чувствуется ",
+"с тобой комфортно просто молчать",
+"расстояние это всего лишь цифра, ты всегда рядом",
+"ты заслуживаешь всего самого лучшего каждый день ",
+"с тобой не соскучишься ",
+"твой характер отдельный вид искусства ",
+"ты умеешь превращать обычные моменты в те, которые будешь долго помнить",
+"ты заслуживаешь каждый день в году для себя",
+"ты осчастливливаешь людей своим присутствием ",
+"тебя трудно найти, легко потерять и невозможно забыть",
+"ты человек рядом с которым можно быть глупым",
+"ты умеешь поддержать даже когда сама устала",
+"с тобой время пролетает незаметно",
+"рядом с тобой хорошо ",
+"ты умеешь быть рядом даже когда далеко ",
+"ты вдохновляешь ",
+"рядом с тобой хочется становится лучше ",
+"твои положительные вибрации чувствуются через экран"
+];
+
+let lastIndex = -1;
+
+function showWish() {
+  let idx;
+  do { idx = Math.floor(Math.random() * wishes.length); }
+  while (idx === lastIndex);
+  lastIndex = idx;
+  document.getElementById('wishText').textContent = wishes[idx];
+}
+</script>
+</body>
+</html>
